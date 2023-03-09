@@ -7,7 +7,7 @@ ThisBuild / scalacOptions ++= Seq( // use ++= to add to existing options
   "-language:implicitConversions",
   "-language:existentials",
   "-unchecked",
-  "-Xfatal-warnings",
+  // "-Xfatal-warnings",
   "-deprecation"
 )
 
