@@ -1,5 +1,4 @@
 import sbtcrossproject.CrossPlugin.autoImport.{CrossType, crossProject}
-import xerial.sbt.Sonatype._
 
 ThisBuild / scalacOptions ++= Seq( // use ++= to add to existing options
   "-encoding",
